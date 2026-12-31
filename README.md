@@ -1,4 +1,4 @@
-# CodeAlpha Data Science Internship — All 4 Tasks
+Data Science 
 
 This folder contains complete, runnable Python solutions for all 4 Data Science tasks listed in **Data Science Tasks & Instructions — CodeAlpha M1.pdf** (CodeAlpha requires completing any **2 or 3** of the 4 tasks).
 
